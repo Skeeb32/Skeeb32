@@ -106,6 +106,11 @@ A native SwiftUI companion concept split into two repos: an adaptive iPhone dash
 
 **Swift · SwiftUI · WatchConnectivity · Xcode**
 
+<p align="center">
+  <a href="https://github.com/Skeeb32/DuoFlow-iPhone"><img src="https://raw.githubusercontent.com/Skeeb32/DuoFlow-iPhone/main/docs/screenshots/iphone-dashboard.png" alt="DuoFlow iPhone dashboard captured in the iPhone simulator" width="330" /></a>
+  <a href="https://github.com/Skeeb32/DuoFlow-watchOS"><img src="https://raw.githubusercontent.com/Skeeb32/DuoFlow-watchOS/main/docs/screenshots/watch-dashboard.png" alt="DuoFlow watchOS home captured in the Apple Watch simulator" width="220" /></a>
+</p>
+
 **Explore:** [iPhone app](https://github.com/Skeeb32/DuoFlow-iPhone) · [watchOS companion](https://github.com/Skeeb32/DuoFlow-watchOS)
 
 ### Global Wealth AI Platform · Reproducible calculations
