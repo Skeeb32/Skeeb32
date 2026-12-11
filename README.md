@@ -18,7 +18,7 @@ Full-stack engineering · Applied machine learning · AI systems · Cloud platfo
 
 ## About
 
-I’m a ** remote Senior Software Engineer and Technical Team Lead at Xelect Online** with **8+ years of experience** across full-stack applications, APIs, AI-powered products, and production infrastructure. I enjoy carrying an idea from architecture through implementation, delivery, and measurement—and making the important trade-offs visible along the way.
+I’m a remote **Senior Software Engineer and Technical Team Lead at Xelect Online** with **8+ years of experience** across full-stack applications, APIs, AI-powered products, and production infrastructure. I enjoy carrying an idea from architecture through implementation, delivery, and measurement—and making the important trade-offs visible along the way.
 
 My current work explores applied ML, explainable predictions, agent runtimes, security education, and native Apple experiences. I value systems that are useful in practice and clear about their limits: reproducible results, inspectable decisions, explicit trust boundaries, and human review where it matters.
 
